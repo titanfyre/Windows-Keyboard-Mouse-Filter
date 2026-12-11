@@ -13,3 +13,4 @@
 /Installer/UI/Package/Payload/*.cat
 /Installer/UI/Package/Payload/Signing.json
 /Installer/UI/Package/Payload/SHA256.json
+/driver/
